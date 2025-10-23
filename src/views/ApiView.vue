@@ -1,6 +1,6 @@
 <template>
   <div class="container mt-4">
-    <h2>🎮 Trending Games (Fetched from API)</h2>
+    <h2>🎮 Trending Games</h2>
     <div v-if="loading">Loading...</div>
     <div class="row" v-else>
       <div v-for="game in games" :key="game.id" class="col-md-4 mb-3">
